@@ -1,8 +1,14 @@
-# Dataset & processed data
+# 1. Directories for raw and processed data (usually large)
 data/
 processed_data/
-models/
+
+# 2. Directory for MLflow artifacts and runs (mlruns is often very large)
 mlruns/
-*.pth
-*.pkl
+
+# 3. Directories/Files that hold trained models (often large)
+models/
+*.pth    # PyTorch model files
+*.pkl    # Python pickle files (often used for models/scalers)
+
+# 4. Large processed data files (CSV) - you only need to keep code in Git
 *.csv
