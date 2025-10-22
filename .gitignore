@@ -1,0 +1,8 @@
+# Dataset & processed data
+data/
+processed_data/
+models/
+mlruns/
+*.pth
+*.pkl
+*.csv
