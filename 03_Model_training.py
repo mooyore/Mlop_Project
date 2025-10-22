@@ -20,7 +20,10 @@ from PIL import Image
 class ImageDataset(Dataset):
     def __init__(self, df, transform=None):
         self.df = df
-        self.transform = transform
+        self.transform = transform or transforms.Compose([
+            transforms.Resize((128, 128)),
+            transforms.ToTensor()
+        ])
 
     def __len__(self):
         return len(self.df)
