@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/User/Desktop/ML_Project/mlruns/856943530508526964/models/m-d27e482ccb134f76972195917b9b3e64/artifacts
+creation_timestamp: 1760982526183
+experiment_id: '856943530508526964'
+last_updated_timestamp: 1760982536871
+model_id: m-d27e482ccb134f76972195917b9b3e64
+model_type: null
+name: model
+source_run_id: a6ab19cc92c94ff3a980f1e0273325a6
+status: 2
+status_message: null

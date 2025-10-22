@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/User/Desktop/ML_Project/mlruns/713017949236810176/65ade98638f54519a110bff4343b457b/artifacts
+deleted_time: 1761158482641
+end_time: 1760777048226
+entry_point_name: ''
+experiment_id: '713017949236810176'
+lifecycle_stage: deleted
+run_id: 65ade98638f54519a110bff4343b457b
+run_name: clean-sow-199
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760777047863
+status: 3
+tags: []
+user_id: User

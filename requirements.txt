@@ -1,0 +1,11 @@
+mlflow
+torch
+torchvision
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+pillow
+pytest
+flake8

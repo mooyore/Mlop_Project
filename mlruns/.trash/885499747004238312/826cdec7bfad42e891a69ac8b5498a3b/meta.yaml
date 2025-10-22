@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/User/Desktop/ML_Project/mlruns/885499747004238312/826cdec7bfad42e891a69ac8b5498a3b/artifacts
+deleted_time: 1760976004579
+end_time: 1760892381877
+entry_point_name: ''
+experiment_id: '885499747004238312'
+lifecycle_stage: deleted
+run_id: 826cdec7bfad42e891a69ac8b5498a3b
+run_name: aged-bass-705
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760891836561
+status: 4
+tags: []
+user_id: User

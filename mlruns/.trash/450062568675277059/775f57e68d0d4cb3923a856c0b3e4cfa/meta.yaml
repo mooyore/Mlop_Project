@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/User/Desktop/ML_Project/mlruns/450062568675277059/775f57e68d0d4cb3923a856c0b3e4cfa/artifacts
+deleted_time: 1760976004567
+end_time: 1760891335884
+entry_point_name: ''
+experiment_id: '450062568675277059'
+lifecycle_stage: deleted
+run_id: 775f57e68d0d4cb3923a856c0b3e4cfa
+run_name: skillful-bass-16
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760891315064
+status: 3
+tags: []
+user_id: User

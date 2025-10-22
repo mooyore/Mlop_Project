@@ -1,0 +1,19 @@
+{
+    "num_train_records": 1400000,
+    "num_test_records": 60000,
+    "num_classes": 10,
+    "missing_train": {
+        "class": 0,
+        "question_title": 0,
+        "question_content": 631689,
+        "best_answer": 24596
+    },
+    "missing_test": {
+        "class": 0,
+        "question_title": 0,
+        "question_content": 27106,
+        "best_answer": 1034
+    },
+    "avg_answer_length": 345.06724357142855,
+    "std_answer_length": 515.5133998069223
+}

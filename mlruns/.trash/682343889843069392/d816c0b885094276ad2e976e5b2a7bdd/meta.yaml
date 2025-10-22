@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/User/Desktop/ML_Project/mlruns/682343889843069392/d816c0b885094276ad2e976e5b2a7bdd/artifacts
+deleted_time: 1760976004568
+end_time: 1760890123773
+entry_point_name: ''
+experiment_id: '682343889843069392'
+lifecycle_stage: deleted
+run_id: d816c0b885094276ad2e976e5b2a7bdd
+run_name: gifted-sheep-368
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760890117523
+status: 4
+tags: []
+user_id: User

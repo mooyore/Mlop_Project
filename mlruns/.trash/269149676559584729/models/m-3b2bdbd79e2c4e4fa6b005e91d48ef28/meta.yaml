@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/User/Desktop/ML_Project/mlruns/269149676559584729/models/m-3b2bdbd79e2c4e4fa6b005e91d48ef28/artifacts
+creation_timestamp: 1760869151637
+experiment_id: '269149676559584729'
+last_updated_timestamp: 1760869166328
+model_id: m-3b2bdbd79e2c4e4fa6b005e91d48ef28
+model_type: null
+name: dogs_classifier
+source_run_id: c5ff0df40458460f91d37f2ad5b5955f
+status: 2
+status_message: null

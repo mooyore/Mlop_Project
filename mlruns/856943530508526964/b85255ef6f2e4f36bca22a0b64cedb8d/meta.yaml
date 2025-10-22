@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/User/Desktop/ML_Project/mlruns/856943530508526964/b85255ef6f2e4f36bca22a0b64cedb8d/artifacts
+end_time: 1761158169310
+entry_point_name: ''
+experiment_id: '856943530508526964'
+lifecycle_stage: active
+run_id: b85255ef6f2e4f36bca22a0b64cedb8d
+run_name: receptive-crane-961
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761154309834
+status: 3
+tags: []
+user_id: User

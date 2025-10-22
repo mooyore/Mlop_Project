@@ -1,0 +1,25 @@
+{
+    "num_total_images": 15515,
+    "num_classes": 12,
+    "class_distribution": {
+        "clothes": 5325,
+        "shoes": 1977,
+        "paper": 1050,
+        "biological": 985,
+        "battery": 945,
+        "cardboard": 891,
+        "plastic": 865,
+        "white-glass": 775,
+        "metal": 769,
+        "trash": 697,
+        "green-glass": 629,
+        "brown-glass": 607
+    },
+    "missing_values": {
+        "class": 0,
+        "image_path": 0
+    },
+    "num_corrupted_images": 0,
+    "avg_image_width": 349.8223009990332,
+    "avg_image_height": 351.705833064776
+}

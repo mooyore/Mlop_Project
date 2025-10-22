@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/User/Desktop/ML_Project/mlruns/269149676559584729/c5ff0df40458460f91d37f2ad5b5955f/artifacts
+deleted_time: 1761158482638
+end_time: 1760869166350
+entry_point_name: ''
+experiment_id: '269149676559584729'
+lifecycle_stage: deleted
+run_id: c5ff0df40458460f91d37f2ad5b5955f
+run_name: shivering-skink-924
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760847123833
+status: 3
+tags: []
+user_id: User

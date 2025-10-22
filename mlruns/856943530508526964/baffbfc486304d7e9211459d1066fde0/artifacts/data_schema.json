@@ -1,0 +1,24 @@
+{
+    "num_train_images": 8000,
+    "num_test_images": 2000,
+    "num_classes": 12,
+    "class_distribution": {
+        "clothes": 2755,
+        "shoes": 1010,
+        "paper": 529,
+        "biological": 506,
+        "battery": 499,
+        "cardboard": 460,
+        "plastic": 434,
+        "metal": 414,
+        "white-glass": 401,
+        "trash": 344,
+        "green-glass": 333,
+        "brown-glass": 315
+    },
+    "batch_size": 16,
+    "image_size": [
+        128,
+        128
+    ]
+}

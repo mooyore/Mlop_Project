@@ -1,0 +1,8 @@
+artifact_location: file:///C:/Users/User/Desktop/ML_Project/mlruns/450062568675277059
+creation_time: 1760891151212
+experiment_id: '450062568675277059'
+last_update_time: 1760976004567
+lifecycle_stage: deleted
+name: Yahoo Answers Topics - Data Preprocessing
+tags:
+  mlflow.experimentKind: custom_model_development

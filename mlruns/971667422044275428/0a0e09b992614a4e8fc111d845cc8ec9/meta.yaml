@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/User/Desktop/ML_Project/mlruns/971667422044275428/0a0e09b992614a4e8fc111d845cc8ec9/artifacts
+end_time: 1760976332400
+entry_point_name: ''
+experiment_id: '971667422044275428'
+lifecycle_stage: active
+run_id: 0a0e09b992614a4e8fc111d845cc8ec9
+run_name: melodic-dog-284
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760976275067
+status: 3
+tags: []
+user_id: User

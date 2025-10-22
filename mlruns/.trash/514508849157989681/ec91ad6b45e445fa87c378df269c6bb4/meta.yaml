@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/User/Desktop/ML_Project/mlruns/514508849157989681/ec91ad6b45e445fa87c378df269c6bb4/artifacts
+deleted_time: 1761158482645
+end_time: 1760776806238
+entry_point_name: ''
+experiment_id: '514508849157989681'
+lifecycle_stage: deleted
+run_id: ec91ad6b45e445fa87c378df269c6bb4
+run_name: legendary-wren-107
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760776805730
+status: 3
+tags: []
+user_id: User

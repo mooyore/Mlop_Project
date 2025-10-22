@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/User/Desktop/ML_Project/mlruns/269149676559584729/045742ecef5d466999f1c80671eb23d2/artifacts
+deleted_time: 1761158482638
+end_time: 1760778204030
+entry_point_name: ''
+experiment_id: '269149676559584729'
+lifecycle_stage: deleted
+run_id: 045742ecef5d466999f1c80671eb23d2
+run_name: agreeable-hawk-127
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760777960997
+status: 4
+tags: []
+user_id: User
