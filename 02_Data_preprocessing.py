@@ -36,15 +36,22 @@ def analyze_image_quality(df, column="image_path"):
     mean_h = sum(heights) / len(heights) if heights else 0
     return len(corrupted), mean_w, mean_h  # คืนค่าแค่จำนวน corrupted
 
-def preprocess_garbage_data(base_path="data/garbage_classification", test_size=0.2, random_state=42):
+def preprocess_garbage_data(base_path="data/garbage_classification", test_size=0.2, random_state=42, subset_size=None):
     """Preprocess Garbage Classification dataset"""
     mlflow.set_experiment("Garbage Classification - Data Preprocessing")
+
+    
 
     with mlflow.start_run():
         mlflow.set_tag("ml.step", "data_preprocessing")
 
         # --- โหลด dataset ---
         df = load_garbage_dataset(base_path)
+
+        # ถ้ามีการกำหนด subset_size จะสุ่มแค่บางส่วนของ dataset
+        if subset_size is not None and len(df) > subset_size:
+            df = df.sample(n=subset_size, random_state=random_state)
+
         mlflow.log_metric("num_total_images", len(df))
 
         # --- แบ่ง train/test ---
