@@ -1,8 +1,0 @@
-artifact_location: file:///C:/Users/User/Desktop/ML_Project/mlruns/514508849157989681
-creation_time: 1760776805515
-experiment_id: '514508849157989681'
-last_update_time: 1761158482645
-lifecycle_stage: deleted
-name: Stanford Dogs - Data Validation
-tags:
-  mlflow.experimentKind: custom_model_development

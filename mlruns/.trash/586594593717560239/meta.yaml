@@ -1,8 +1,0 @@
-artifact_location: file:///C:/Users/User/Desktop/ML_Project/mlruns/586594593717560239
-creation_time: 1760895960870
-experiment_id: '586594593717560239'
-last_update_time: 1760976004579
-lifecycle_stage: deleted
-name: 20 Newsgroups - Data Validation
-tags:
-  mlflow.experimentKind: custom_model_development

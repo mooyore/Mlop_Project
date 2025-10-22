@@ -1,8 +1,0 @@
-{
-    "total_train_images": 12000,
-    "total_test_images": 8580,
-    "num_classes": 120,
-    "avg_image_width": null,
-    "avg_image_height": null,
-    "checked_images": 0
-}
