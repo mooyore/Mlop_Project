@@ -36,7 +36,7 @@ def test_scaler_range():
 
 def test_preprocess_garbage_data_small():
     # เรียก preprocess_garbage_data จาก module
-    df_train, df_test, le = module.preprocess_garbage_data(subset_size=4)
+    df_train, df_test, le = module.preprocess_garbage_data(subset_size=8)
     
     # ตรวจจำนวน rows ใน train/test
     assert len(df_train) > 0
