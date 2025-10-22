@@ -10,7 +10,7 @@ spec.loader.exec_module(module)
 
 def test_dataloader_shapes():
     # เรียกผ่าน module
-    df_train, df_test, _ = module.preprocess_garbage_data(subset_size=4)
+    df_train, df_test, _ = module.preprocess_garbage_data(subset_size=100)
     dataset = module.ImageDataset(df_train)
     loader = DataLoader(dataset, batch_size=2)
     

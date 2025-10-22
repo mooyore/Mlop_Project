@@ -198,4 +198,4 @@ def train_garbage_cnn(epochs=5, batch_size=16, learning_rate=1e-3):
             print(f"Test accuracy {test_acc:.4f} < {ACCURACY_THRESHOLD}, not registering.")
 
 if __name__ == "__main__":
-    train_garbage_cnn(epochs=5, batch_size=32, learning_rate=1e-4) 
+    train_garbage_cnn(epochs=20, batch_size=32, learning_rate=1e-4) 
